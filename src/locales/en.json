@@ -1,0 +1,10 @@
+{
+  "fullName": "Full Name",
+  "passport": "Passport/ID",
+  "nationality": "Nationality",
+  "gender": "Gender",
+  "dob": "Date of Birth",
+  "email": "Email",
+  "phone": "Phone",
+  "next": "Next"
+}
